@@ -12,25 +12,27 @@
 ***
 
 **_EXAMPLE_**
-<pre>**Reproducible in SSP and/or SMP:** Both
-**Client or Server:** Client
-**Crash or other:** other
-**Steps to Reproduce:** Start playing, run Waila for a little while. Notice dramatic drop in FPS.
-**Pack Version:** 1.2.0.3
-**Custom mods:** Waila
-**Log:**
 
-**Other information:** This issue arises from the way Minetweaker handles recipes conflicting with NEI's hooks. Unable to fix until either mod releases a related update.</pre>
+><pre>**Reproducible in SSP and/or SMP:** Both
+>**Client or Server:** Client
+>**Crash or other:** other
+>**Steps to Reproduce:** Start playing, run Waila for a little while. Notice dramatic drop in FPS.
+>**Pack Version:** 1.2.0.3
+>**Custom mods:** Waila
+>**Log:**
+
+>**Other information:** This issue arises from the way Minetweaker handles recipes conflicting with NEI's hooks. Unable to fix until either mod releases a related update.</pre>
 
 ***
 
 **__FINISHED PRODUCT__**
-**Reproducible in SSP and/or SMP:** Both <br>
-**Client or Server:** Client <br>
-**Crash or other:** other <br>
-**Steps to Reproduce:** Start playing, run Waila for a little while. Notice dramatic drop in FPS. <br>
-**Pack Version:** 1.2.0.3 <br>
-**Custom mods:** Waila <br>
-**Log:** N/A <br>
 
-**Other information:** This issue arises from the way Minetweaker handles recipes conflicting with NEI's hooks. Unable to fix until either mod releases a related update.
+>**Reproducible in SSP and/or SMP:** Both <br>
+>**Client or Server:** Client <br>
+>**Crash or other:** other <br>
+>**Steps to Reproduce:** Start playing, run Waila for a little while. Notice dramatic drop in FPS. <br>
+>**Pack Version:** 1.2.0.3 <br>
+>**Custom mods:** Waila <br>
+>**Log:** N/A <br>
+
+>**Other information:** This issue arises from the way Minetweaker handles recipes conflicting with NEI's hooks. Unable to fix until either mod releases a related update.
