@@ -21,9 +21,9 @@
 
 **__FINISHED PRODUCT__**
 
->**Mod Name:** Generic Mod
->**Mod type (Magic/Tech/Other):** Other
->**Website:** generic.website.com
->**Permissions location:** Under "Mod Packs" on the forum post.
+>**Mod Name:** Generic Mod <br>
+>**Mod type (Magic/Tech/Other):** Other <br>
+>**Website:** generic.website.com <br>
+>**Permissions location:** Under "Mod Packs" on the forum post. <br>
 >
 >**Reason for suggesting:** This should not say "A cool mod." It should explain WHY the mod is cool. The wow factor. Why you think it fits in the pack nicely.
