@@ -1,4 +1,6 @@
 **_Copy and paste this, see below for examples._**
+[Already suggested](https://docs.google.com/document/d/1fLwQguJmTKx5x43NzPLlbw4CYuUEQLqvCr1UZ4g5iOo/edit?usp=sharing)<br>
+
 ><pre>**Mod Name:** 
 >**Mod type (Magic/Tech/Other):** 
 >**Website:**
