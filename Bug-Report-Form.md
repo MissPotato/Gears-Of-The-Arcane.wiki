@@ -1,3 +1,5 @@
+Before reporting any bugs please make sure it has not been reported.
+
 **_Copy and paste this, see below for examples._**
 ><pre>**Reproducible in SSP and/or SMP:** 
 >**Client or Server:** 
