@@ -1,4 +1,4 @@
-Before reporting any bugs please make sure it has not been reported.
+Before reporting any bugs please make sure it has not been reported. Copy the below text into a new issue. You can open a new issue by pressing the (!) button on the left tabs, then press the green "New Issue" button. 
 
 **_Copy and paste this, see below for examples._**
 ><pre>**Reproducible in SSP and/or SMP:** 
