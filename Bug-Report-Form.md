@@ -1,4 +1,4 @@
-Before reporting any bugs please make sure it has not been reported. Copy the below text into a new issue. You can open a new issue by pressing the (!) button on the left tabs, then press the green "New Issue" button. 
+Before reporting any bugs please make sure it has not been reported. As well, check to make sure it hasn't been fixed in the newest version. Copy the below text into a new issue. You can open a new issue by pressing the (!) button on the left tabs, then press the green "New Issue" button. 
 <br> <br>
 Quicklinks:<br>
 [Closed Issues](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/issues?q=is%3Aissue+is%3Aclosed)<br>
