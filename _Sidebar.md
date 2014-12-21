@@ -1,1 +1,1 @@
-Tes
+[Test](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/wiki/Table-of-Contents)
