@@ -1,0 +1,3 @@
+This is just a link back to the minecraft forum, so that you can download the newest update. For instructions on how to install the pack if you have not done this before, please just use the FTB launcher it does it for you. If you are persistent on not using the FTB launcher, please consult google. 
+
+[Minecraft Forum](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/mod-packs/1291833-gears-of-the-arcane-v1-2-0-10)
