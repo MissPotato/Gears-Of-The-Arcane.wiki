@@ -1,5 +1,12 @@
 - [Home](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/wiki/Home)<br>
 - Issues/Bugs<br>
- - [Open issues](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/issues)
+ - [Open Issues](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/issues)
  - [Closed Issues](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/issues?q=is%3Aissue+is%3Aclosed)
  - [Open a new Issue](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/issues/new)
+ - [Report a Bug](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/issues/4)
+ - [Mod requests] Not accepting mods right now
+- Installing the Pack
+ - [Using FTB](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/wiki/Installing-Using-FTB-Launcher)
+ - [Manual Installation](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/wiki/Manual-Instalation)
+ - [Importing from FTB to MultiMC](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/wiki/Import-from-FTB-using-MultiMC5)
+- [Staff](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/wiki/Staff)
