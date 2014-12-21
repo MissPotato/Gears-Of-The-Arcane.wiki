@@ -8,7 +8,7 @@
 **6)** Install mods from downloaded patch.<br>
 **7)** Install configs from downloaded patch.<br>
 **8)** Update Forge if necessary.<br>
-**9)** Start minecraft. Enjoy.<br>
+**9)** Start minecraft. Enjoy.<br><br>
 
 
 **_Install Using MultiMC_**<br>
@@ -26,7 +26,7 @@
 **11)** Copy "configs" from downloaded modpack file to this opened folder, and close out.<br>
 **12)** Click settings above where "edit mod" is.<br>
 **13)** Click "Java" tab. Increase PremGen 128, hit ok.<br>
-**14)** Start Minecraft.<br>
+**14)** Start Minecraft.<br><br>
 
 
 **_Install Using FTB Launcher_**<br>
@@ -39,7 +39,7 @@
 **6)** Press add.<br>
 **7)** Go to 3RD Party Packs<br>
 **8)** Find "Gears of the Arcane"<br>
-**9)** Launch.<br>
+**9)** Launch.<br><br>
 
 
 --NOTES--
