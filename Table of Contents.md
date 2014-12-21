@@ -3,4 +3,3 @@
  - [Open issues](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/issues)
  - [Closed Issues](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/issues?q=is%3Aissue+is%3Aclosed)
  - [Open a new Issue](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/issues/new)
--
