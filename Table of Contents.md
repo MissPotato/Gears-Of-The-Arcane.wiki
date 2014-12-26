@@ -9,4 +9,5 @@
  - [Using FTB](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/wiki/Installing-Using-FTB-Launcher)
  - [Manual Installation](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/wiki/Manual-Instalation)
  - [Importing from FTB to MultiMC](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/wiki/Import-from-FTB-using-MultiMC5)
+- [Mod Pack List](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/wiki/Mod-Pack-List)
 - [Staff](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/wiki/Staff)
