@@ -4,7 +4,7 @@
  - [Closed Issues](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/issues?q=is%3Aissue+is%3Aclosed)
  - [Open a new Issue](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/issues/new)
  - [Report a Bug](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/issues/4)
- - [Make a suggestion](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/Suggestion)
+ - [Make a suggestion](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/wiki/Suggestion)
  - [Mod requests] Not accepting mods right now
 - Installing the Pack
  - [Using FTB](https://github.com/MrPotatoGaming/Gears-Of-The-Arcane/wiki/Installing-Using-FTB-Launcher)
